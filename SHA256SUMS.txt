@@ -1,0 +1,2 @@
+c784cd8f3c195f21e593a54f6b918727a4b257af7b148655e08d5ada595d0bf4  /Users/quanda1102/Downloads/ChatGPT-x64.msix
+cad242e4feba61bade11a165e51af8e94214d714a42d0e52fe0ad66a506c8241  ChatGPT-x64.msix.7z
